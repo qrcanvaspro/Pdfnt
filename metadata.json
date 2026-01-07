@@ -1,0 +1,7 @@
+{
+  "name": "VisionPDF Pro",
+  "description": "A high-performance, professional image-to-PDF conversion tool featuring AI-powered smart document analysis, batch processing, and high-fidelity output.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
